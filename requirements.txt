@@ -1,0 +1,27 @@
+# Core Framework
+streamlit==1.38.0
+
+# Data Processing
+pandas==2.2.3
+numpy==1.26.4
+
+# Machine Learning & NLP
+scikit-learn==1.5.2
+sentence-transformers==3.0.1
+transformers==4.44.0
+torch==2.4.1
+safetensors==0.4.4
+joblib==1.4.2
+
+# Visualization
+plotly==5.24.1
+
+# Optional (For advanced chat/AI querying in future)
+pandasai==2.0.33
+
+# Utilities
+tqdm==4.66.5
+regex==2024.9.11
+
+# Compatibility (ensures embeddings/models load cleanly)
+huggingface-hub==0.25.2
